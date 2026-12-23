@@ -1,0 +1,3 @@
+numbers=[3,7,2,7,5]
+numbers.sort()
+print("The second largest number:",numbers[-2])
