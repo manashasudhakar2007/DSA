@@ -5,6 +5,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0009-palindrome-number](https://github.com/manashasudhakar2007/DSA/tree/main/0009-palindrome-number/) | Easy |
+| [0069-sqrtx](https://github.com/manashasudhakar2007/DSA/tree/main/0069-sqrtx/) | Easy |
 | [0231-power-of-two](https://github.com/manashasudhakar2007/DSA/tree/main/0231-power-of-two/) | Easy |
 | [0412-fizz-buzz](https://github.com/manashasudhakar2007/DSA/tree/main/0412-fizz-buzz/) | Easy |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/manashasudhakar2007/DSA/tree/main/1281-subtract-the-product-and-sum-of-digits-of-an-integer/) | Easy |
@@ -34,4 +35,12 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0231-power-of-two](https://github.com/manashasudhakar2007/DSA/tree/main/0231-power-of-two/) | Easy |
+## Binary Search
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0069-sqrtx](https://github.com/manashasudhakar2007/DSA/tree/main/0069-sqrtx/) | Easy |
+## Newton's Method
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0069-sqrtx](https://github.com/manashasudhakar2007/DSA/tree/main/0069-sqrtx/) | Easy |
 <!---LeetCode Topics End-->
