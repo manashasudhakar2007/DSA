@@ -5,6 +5,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0009-palindrome-number](https://github.com/manashasudhakar2007/DSA/tree/main/0009-palindrome-number/) | Easy |
+| [0066-plus-one](https://github.com/manashasudhakar2007/DSA/tree/main/0066-plus-one/) | Easy |
 | [0069-sqrtx](https://github.com/manashasudhakar2007/DSA/tree/main/0069-sqrtx/) | Easy |
 | [0231-power-of-two](https://github.com/manashasudhakar2007/DSA/tree/main/0231-power-of-two/) | Easy |
 | [0412-fizz-buzz](https://github.com/manashasudhakar2007/DSA/tree/main/0412-fizz-buzz/) | Easy |
@@ -43,4 +44,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0069-sqrtx](https://github.com/manashasudhakar2007/DSA/tree/main/0069-sqrtx/) | Easy |
+## Array
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0066-plus-one](https://github.com/manashasudhakar2007/DSA/tree/main/0066-plus-one/) | Easy |
 <!---LeetCode Topics End-->
