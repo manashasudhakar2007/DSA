@@ -5,6 +5,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0009-palindrome-number](https://github.com/manashasudhakar2007/DSA/tree/main/0009-palindrome-number/) | Easy |
+| [0231-power-of-two](https://github.com/manashasudhakar2007/DSA/tree/main/0231-power-of-two/) | Easy |
 | [0412-fizz-buzz](https://github.com/manashasudhakar2007/DSA/tree/main/0412-fizz-buzz/) | Easy |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/manashasudhakar2007/DSA/tree/main/1281-subtract-the-product-and-sum-of-digits-of-an-integer/) | Easy |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/manashasudhakar2007/DSA/tree/main/1342-number-of-steps-to-reduce-a-number-to-zero/) | Easy |
@@ -18,6 +19,7 @@
 ## Bit Manipulation
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0231-power-of-two](https://github.com/manashasudhakar2007/DSA/tree/main/0231-power-of-two/) | Easy |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/manashasudhakar2007/DSA/tree/main/1342-number-of-steps-to-reduce-a-number-to-zero/) | Easy |
 ## String
 | Problem Name | Difficulty |
@@ -28,4 +30,8 @@
 | ------- | ------- |
 | [0412-fizz-buzz](https://github.com/manashasudhakar2007/DSA/tree/main/0412-fizz-buzz/) | Easy |
 | [1688-count-of-matches-in-tournament](https://github.com/manashasudhakar2007/DSA/tree/main/1688-count-of-matches-in-tournament/) | Easy |
+## Recursion
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0231-power-of-two](https://github.com/manashasudhakar2007/DSA/tree/main/0231-power-of-two/) | Easy |
 <!---LeetCode Topics End-->
